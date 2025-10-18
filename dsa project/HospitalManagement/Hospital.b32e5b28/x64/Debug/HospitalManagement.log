@@ -1,0 +1,12 @@
+﻿  main.cpp
+D:\dsa project\HospitalManagement\main.cpp(67,2): error C3861: 'getline': identifier not found
+D:\dsa project\HospitalManagement\main.cpp(69,2): error C3861: 'getline': identifier not found
+D:\dsa project\HospitalManagement\main.cpp(89,14): warning C4244: 'argument': conversion from '__int64' to 'int', possible loss of data
+D:\dsa project\HospitalManagement\main.cpp(219,4): error C4996: 'getch': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _getch. See online help for details.
+D:\dsa project\HospitalManagement\main.cpp(223,4): error C4996: 'getch': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _getch. See online help for details.
+D:\dsa project\HospitalManagement\main.cpp(227,4): error C4996: 'getch': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _getch. See online help for details.
+D:\dsa project\HospitalManagement\main.cpp(232,4): error C4996: 'getch': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _getch. See online help for details.
+D:\dsa project\HospitalManagement\main.cpp(243,3): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\dsa project\HospitalManagement\main.cpp(244,3): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\dsa project\HospitalManagement\main.cpp(245,3): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\dsa project\HospitalManagement\main.cpp(246,3): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
